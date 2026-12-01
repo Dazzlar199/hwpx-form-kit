@@ -1,0 +1,20 @@
+# personal data and signatures
+.env
+applicant.yaml
+*.png
+*.jpg
+signature*
+# outputs
+out/
+build/
+dist/
+*.pdf
+*.hwp
+*.hwpx
+!examples/*.example.*
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/

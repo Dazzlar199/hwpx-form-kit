@@ -1,0 +1,10 @@
+# Copy to applicant.yaml (git-ignored) and fill in your own values.
+# Do NOT put resident registration numbers or bank accounts here.
+name: 홍길동
+birth: 1990-01-01          # YYYY-MM-DD
+phone: 010-0000-0000
+email: applicant@example.com
+address: 예시시 예시구 예시로 1
+sex: 남
+org: 예시상점
+signature: signature.png   # transparent PNG, relative to this file
